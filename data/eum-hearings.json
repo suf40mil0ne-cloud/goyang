@@ -1,6 +1,6 @@
 {
-  "crawledAt": "2026-12-07T14:50:01.639Z",
-  "count": 63,
+  "crawledAt": "2026-12-08T04:03:11.774Z",
+  "count": 61,
   "items": [
     {
       "seq": "6283",
@@ -11,17 +11,6 @@
       "hearingStartDate": "2026-12-07",
       "hearingEndDate": "2026-12-21",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6283&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 1
-    },
-    {
-      "seq": "6282",
-      "title": "도시계획시설(도로: 대2-61호선)사업 공사완료 공고",
-      "noticeNumber": "공고 제2026-2483호",
-      "agency": "인천광역시 철도도로국 도로과",
-      "publishedAt": "2026-12-07",
-      "hearingStartDate": "2026-12-07",
-      "hearingEndDate": "2026-12-07",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6282&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 1
     },
     {
@@ -650,17 +639,6 @@
       "hearingEndDate": "2026-12-21",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6222&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 6
-    },
-    {
-      "seq": "6176",
-      "title": "공도 진사 도시계획시설(도로: 중로3-148호선, 소로2-269호선)결정(변경)(안) 재열람공고",
-      "noticeNumber": "경기도 안성시 공고 제2026-3076호",
-      "agency": "경기도 안성시 경제도시국 도시정책과",
-      "publishedAt": "2026-11-23",
-      "hearingStartDate": "2026-11-23",
-      "hearingEndDate": "2026-12-07",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6176&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
     },
     {
       "seq": "6158",
