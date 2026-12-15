@@ -1,7 +1,18 @@
 {
-  "crawledAt": "2026-12-14T22:03:20.405Z",
+  "crawledAt": "2026-12-15T16:27:45.959Z",
   "count": 65,
   "items": [
+    {
+      "seq": "6339",
+      "title": "파주 도시관리계획(관리지역 세분) 결정(변경)(안) 재열람·공고",
+      "noticeNumber": "경기도 파주시 공고 제2026-3274호",
+      "agency": "경기도 파주시 도시발전국 도시계획과",
+      "publishedAt": "2026-12-15",
+      "hearingStartDate": "2026-12-15",
+      "hearingEndDate": "2026-12-29",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6339&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 1
+    },
     {
       "seq": "6326",
       "title": "양평 군계획시설(문화시설) 실시계획(변경)인가를 위한 열람 공고-양평국제평화공원 조성 부지",
@@ -98,8 +109,8 @@
       "publishedAt": "2026-12-11",
       "hearingStartDate": "2026-12-11",
       "hearingEndDate": "2026-12-28",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6302&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 1
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6302&pageNo=2&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 2
     },
     {
       "seq": "6299",
@@ -208,8 +219,8 @@
       "publishedAt": "2026-12-10",
       "hearingStartDate": "2026-12-10",
       "hearingEndDate": "2026-12-23",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6303&pageNo=2&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 2
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6303&pageNo=3&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 3
     },
     {
       "seq": "6298",
@@ -307,8 +318,8 @@
       "publishedAt": "2026-12-07",
       "hearingStartDate": "2026-12-07",
       "hearingEndDate": "2026-12-22",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6279&pageNo=3&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 3
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6279&pageNo=4&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 4
     },
     {
       "seq": "6278",
@@ -417,8 +428,8 @@
       "publishedAt": "2026-12-03",
       "hearingStartDate": "2026-12-03",
       "hearingEndDate": "2026-12-17",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6264&pageNo=4&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 4
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6264&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 5
     },
     {
       "seq": "6262",
@@ -527,8 +538,8 @@
       "publishedAt": "2026-12-03",
       "hearingStartDate": "2026-12-03",
       "hearingEndDate": "2026-12-17",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6248&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 5
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6248&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 6
     },
     {
       "seq": "6228",
@@ -586,17 +597,6 @@
       "listPage": 6
     },
     {
-      "seq": "6211",
-      "title": "일죽 방초 도시관리계획[도시계획시설(가스공급설비)] 결정(폐지)(안) 전 열람공고",
-      "noticeNumber": "경기도 안성시 공고 제2026-3149호",
-      "agency": "경기도 안성시 경제도시국 도시정책과",
-      "publishedAt": "2026-12-01",
-      "hearingStartDate": "2026-12-01",
-      "hearingEndDate": "2026-12-15",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6211&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
       "seq": "6270",
       "title": "도시계획도로(도로:소로2-485, 소로2-486)사업 실시계획인가를 위한 열람 및 사업인정에 관한 의견청취 공고",
       "noticeNumber": "충청남도 서산시 공고 제2026-2810호",
@@ -606,39 +606,6 @@
       "hearingEndDate": "2026-12-18",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6270&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 6
-    },
-    {
-      "seq": "6235",
-      "title": "경산 도시계획시설(도로: 소로1-하25호선)사업 실시계획인가 열람공고",
-      "noticeNumber": "경상북도 경산시 공고 제2026-2171호",
-      "agency": "경상북도 경산시 건설안전국 도시과",
-      "publishedAt": "2026-11-30",
-      "hearingStartDate": "2026-11-30",
-      "hearingEndDate": "2026-12-15",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6235&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6234",
-      "title": "경산 도시계획시설(도로: 소로2-남산7호선)사업 실시계획인가 열람공고",
-      "noticeNumber": "경상북도 경산시 공고 제2026-2185호",
-      "agency": "경상북도 경산시 건설안전국 도시과",
-      "publishedAt": "2026-11-30",
-      "hearingStartDate": "2026-11-30",
-      "hearingEndDate": "2026-12-15",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6234&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6224",
-      "title": "장성 군관리계획(용도지역·지구, 지구단위계획구역·계획) 결정(변경)(안) 및 전략환경영향평가서(초안) 주민열람 공고",
-      "noticeNumber": "전남광주통합특별시 장성군 공고 제2026-1223호",
-      "agency": "전남광주통합특별시 장성군 지역개발과 도시계획팀",
-      "publishedAt": "2026-11-30",
-      "hearingStartDate": "2026-11-30",
-      "hearingEndDate": "2026-12-15",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6224&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
     },
     {
       "seq": "6215",
@@ -660,17 +627,6 @@
       "hearingStartDate": "2026-11-30",
       "hearingEndDate": "2026-12-16",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6194&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
-    },
-    {
-      "seq": "6216",
-      "title": "홍천 군관리계획(공원조성계획) 결정(변경)(안) 열람·공고",
-      "noticeNumber": "강원특별자치도 홍천군 공고 제2026-1981호",
-      "agency": "강원특별자치도 홍천군 건설안전국 도시교통과",
-      "publishedAt": "2026-11-27",
-      "hearingStartDate": "2026-11-27",
-      "hearingEndDate": "2026-12-15",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6216&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 7
     },
     {
@@ -714,8 +670,52 @@
       "publishedAt": "2026-11-26",
       "hearingStartDate": "2026-11-26",
       "hearingEndDate": "2026-12-28",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6199&pageNo=8&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 8
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6199&pageNo=9&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 9
+    },
+    {
+      "seq": "6222",
+      "title": "도시관리계획(용도지구, 지구단위계획구역 및 지구단위계획) 결정(변경)",
+      "noticeNumber": "인천광역시 공고 제2026-2350호",
+      "agency": "인천광역시",
+      "publishedAt": "2026-11-23",
+      "hearingStartDate": "2026-11-23",
+      "hearingEndDate": "2026-12-21",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6222&pageNo=10&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 10
+    },
+    {
+      "seq": "6158",
+      "title": "도시관리계획(용도지구, 수봉 지구단위계획) 결정(변경)(안)",
+      "noticeNumber": "인천광역시 공고 제2026-2349호",
+      "agency": "인천광역시",
+      "publishedAt": "2026-11-23",
+      "hearingStartDate": "2026-11-23",
+      "hearingEndDate": "2026-12-21",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6158&pageNo=10&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 10
+    },
+    {
+      "seq": "6152",
+      "title": "도시관리계획(용도지구: 고도지구, 월미 지구단위계획) 결정(변경)(안) 및 전략환경영향평가서(초안) 주민 공고·열람",
+      "noticeNumber": "인천광역시 공고 제2026-2352호",
+      "agency": "인천광역시 도시계획국 도시관리과",
+      "publishedAt": "2026-11-23",
+      "hearingStartDate": "2026-11-23",
+      "hearingEndDate": "2026-12-21",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6152&pageNo=10&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 10
+    },
+    {
+      "seq": "6313",
+      "title": "여의대방2역세권(신길동 4-5일원) 장기전세주택  도시정비형 재개발사업 정비구역 지정 및  정비계획 결정(안)에 대한 공람공고",
+      "noticeNumber": "서울특별시 영등포구 공고 제2026-2169호",
+      "agency": "서울특별시 영등포구 도시공간국 재개발사업과",
+      "publishedAt": "2026-11-19",
+      "hearingStartDate": "2026-11-19",
+      "hearingEndDate": "2026-12-21",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6313&pageNo=11&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 11
     }
   ]
 }
