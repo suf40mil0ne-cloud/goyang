@@ -1,6 +1,6 @@
 {
-  "crawledAt": "2026-12-21T12:43:24.156Z",
-  "count": 60,
+  "crawledAt": "2026-12-21T21:30:39.095Z",
+  "count": 56,
   "items": [
     {
       "seq": "6367",
@@ -311,17 +311,6 @@
       "listPage": 3
     },
     {
-      "seq": "6316",
-      "title": "도시계획시설(도로: 강화 중로2-4호선)사업 공사완료 공고 [수협사거리 교차로 개선공사]",
-      "noticeNumber": "공고 제2026-1792호",
-      "agency": "인천광역시 강화군 안전건설국 도로교통과",
-      "publishedAt": "2026-12-14",
-      "hearingStartDate": "2026-12-14",
-      "hearingEndDate": "2026-12-21",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6316&pageNo=4&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 4
-    },
-    {
       "seq": "6301",
       "title": "도시관리계획(도시계획시설: 공원, 녹지, 도로, 철도, 전기공급설비) 결정(변경)(안) 재공고·열람",
       "noticeNumber": "인천광역시 공고 제2026-2642호",
@@ -575,28 +564,6 @@
       "listPage": 6
     },
     {
-      "seq": "6283",
-      "title": "공도 마정 도시계획시설(도로: 소로2-235호선) 실시계획(변경) 작성 전 열람공고",
-      "noticeNumber": "경기도 안성시 공고 제2026-3211호",
-      "agency": "경기도 안성시 경제도시국 도시정책과",
-      "publishedAt": "2026-12-07",
-      "hearingStartDate": "2026-12-07",
-      "hearingEndDate": "2026-12-21",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6283&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6281",
-      "title": "고삼 월향지구 도시관리계획(관광휴양형 지구단위계획) 결정(변경)(안) 재 열람공고",
-      "noticeNumber": "경기도 안성시 공고 제2026-3217호",
-      "agency": "경기도 안성시 경제도시국 도시정책과",
-      "publishedAt": "2026-12-07",
-      "hearingStartDate": "2026-12-07",
-      "hearingEndDate": "2026-12-21",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6281&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
       "seq": "6279",
       "title": "경산 도시계획시설(폐기물처리 및  재활용시설-매립장)사업 실시계획인가 열람공고",
       "noticeNumber": "경상북도 경산시 공고 제2026-2227호",
@@ -605,17 +572,6 @@
       "hearingStartDate": "2026-12-07",
       "hearingEndDate": "2026-12-22",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6279&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6278",
-      "title": "군산 페이퍼코리아 공장부지 지구단위계획 결정(변경) 입안 열람공고",
-      "noticeNumber": "전북특별자치도 군산시 공고 제2026-2724호",
-      "agency": "전북특별자치도 군산시 안전건설국 도시계획과",
-      "publishedAt": "2026-12-07",
-      "hearingStartDate": "2026-12-07",
-      "hearingEndDate": "2026-12-21",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6278&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 6
     },
     {
