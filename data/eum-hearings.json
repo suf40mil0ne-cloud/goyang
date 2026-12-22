@@ -1,7 +1,18 @@
 {
-  "crawledAt": "2026-12-22T11:07:01.101Z",
-  "count": 61,
+  "crawledAt": "2026-12-22T18:54:59.299Z",
+  "count": 59,
   "items": [
+    {
+      "seq": "6350",
+      "title": "도시관리계획(안) 열람공고(서구 서대신동3가 161-31번지 일원 연구시설)",
+      "noticeNumber": "부산광역시 공고 제2026-3616호",
+      "agency": "부산광역시 도시공간계획국 도시공간조성과",
+      "publishedAt": "2026-12-23",
+      "hearingStartDate": "2026-12-23",
+      "hearingEndDate": "2027-01-06",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6350&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 1
+    },
     {
       "seq": "6374",
       "title": "2030 부여 군관리계획(재정비) 결정(변경)(안), 전략환경영향평가서(초안) 및 기후변화영향평가서(초안) 주민공람 공고",
@@ -87,8 +98,8 @@
       "publishedAt": "2026-12-18",
       "hearingStartDate": "2026-12-18",
       "hearingEndDate": "2027-01-01",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6370&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 1
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6370&pageNo=2&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 2
     },
     {
       "seq": "6364",
@@ -197,8 +208,8 @@
       "publishedAt": "2026-12-17",
       "hearingStartDate": "2026-12-17",
       "hearingEndDate": "2026-12-31",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6340&pageNo=2&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 2
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6340&pageNo=3&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 3
     },
     {
       "seq": "6333",
@@ -307,8 +318,8 @@
       "publishedAt": "2026-12-14",
       "hearingStartDate": "2026-12-14",
       "hearingEndDate": "2026-12-28",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6326&pageNo=3&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 3
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6326&pageNo=4&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 4
     },
     {
       "seq": "6320",
@@ -406,8 +417,8 @@
       "publishedAt": "2026-12-11",
       "hearingStartDate": "2026-12-11",
       "hearingEndDate": "2026-12-31",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6299&pageNo=4&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 4
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6299&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 5
     },
     {
       "seq": "6277",
@@ -516,8 +527,8 @@
       "publishedAt": "2026-12-10",
       "hearingStartDate": "2026-12-10",
       "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6314&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 5
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6314&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 6
     },
     {
       "seq": "6307",
@@ -595,39 +606,6 @@
       "hearingEndDate": "2026-12-30",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6297&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 6
-    },
-    {
-      "seq": "6293",
-      "title": "죽산 도시계획시설(체육시설: 골프장-골프클럽Q) 사업시행자 지정 및 실시계획인가(변경) 전 열람공고",
-      "noticeNumber": "경기도 안성시 공고 제2026-3147호",
-      "agency": "경기도 안성시 경제도시국 도시정책과",
-      "publishedAt": "2026-12-08",
-      "hearingStartDate": "2026-12-08",
-      "hearingEndDate": "2026-12-22",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6293&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6285",
-      "title": "개발행위허가 제한지역 지정을 위한 열람공고 [신당·청구 역세권 일대 지구단위계획구역 내 신당동 295-27일대 등 2개소 구역]",
-      "noticeNumber": "서울특별시 중구 공고 제2026-1292호",
-      "agency": "서울특별시 중구 도시관리국 도심정비과",
-      "publishedAt": "2026-12-08",
-      "hearingStartDate": "2026-12-08",
-      "hearingEndDate": "2026-12-22",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6285&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6279",
-      "title": "경산 도시계획시설(폐기물처리 및  재활용시설-매립장)사업 실시계획인가 열람공고",
-      "noticeNumber": "경상북도 경산시 공고 제2026-2227호",
-      "agency": "경상북도 경산시 건설안전국 도시과",
-      "publishedAt": "2026-12-07",
-      "hearingStartDate": "2026-12-07",
-      "hearingEndDate": "2026-12-22",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6279&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
     },
     {
       "seq": "6276",
