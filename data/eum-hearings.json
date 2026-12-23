@@ -1,7 +1,18 @@
 {
-  "crawledAt": "2026-12-23T13:18:41.441Z",
-  "count": 64,
+  "crawledAt": "2026-12-23T19:49:11.337Z",
+  "count": 63,
   "items": [
+    {
+      "seq": "6377",
+      "title": "도시관리계획[동작구 숭실대입구역 주변 지구단위계획구역 및 계획 결정(안)] 재열람공고",
+      "noticeNumber": "서울특별시 동작구 공고 제2026-2142호",
+      "agency": "서울특별시 동작구 신속개발국 도시계획과",
+      "publishedAt": "2026-12-24",
+      "hearingStartDate": "2026-12-24",
+      "hearingEndDate": "2027-01-07",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6377&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 1
+    },
     {
       "seq": "6392",
       "title": "도시관리계획(도시계획시설: 도로) 결정(안) 재공고？열람",
@@ -87,8 +98,8 @@
       "publishedAt": "2026-12-21",
       "hearingStartDate": "2026-12-21",
       "hearingEndDate": "2027-01-08",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6366&pageNo=1&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 1
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6366&pageNo=2&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 2
     },
     {
       "seq": "6365",
@@ -186,8 +197,8 @@
       "publishedAt": "2026-12-17",
       "hearingStartDate": "2026-12-17",
       "hearingEndDate": "2026-12-31",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6384&pageNo=2&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 2
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6384&pageNo=3&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 3
     },
     {
       "seq": "6356",
@@ -296,8 +307,8 @@
       "publishedAt": "2026-12-16",
       "hearingStartDate": "2026-12-16",
       "hearingEndDate": "2026-12-30",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6347&pageNo=3&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 3
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6347&pageNo=4&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 4
     },
     {
       "seq": "6344",
@@ -487,6 +498,17 @@
       "listPage": 5
     },
     {
+      "seq": "6398",
+      "title": "서초동 1448 공공지원민간임대주택(청년안심주택) 공급촉진지구 지정·지구계획(변경) 등을 위한 열람 공고",
+      "noticeNumber": "서울특별시 서초구 공고 제2026-2474호",
+      "agency": "서울특별시 서초구 공간혁신국 도시계획과",
+      "publishedAt": "2026-12-10",
+      "hearingStartDate": "2026-12-10",
+      "hearingEndDate": "2026-12-24",
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6398&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 5
+    },
+    {
       "seq": "6386",
       "title": "중앙철재종합상가 시장정비사업 추진계획 승인 추천 신청에따른 재공람·공고",
       "noticeNumber": "서울특별시 금천구 공고 제2026-2176호",
@@ -494,8 +516,8 @@
       "publishedAt": "2026-12-10",
       "hearingStartDate": "2026-12-10",
       "hearingEndDate": "2027-01-11",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6386&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 5
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6386&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 6
     },
     {
       "seq": "6372",
@@ -505,8 +527,8 @@
       "publishedAt": "2026-12-10",
       "hearingStartDate": "2026-12-10",
       "hearingEndDate": "2027-01-11",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6372&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 5
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6372&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 6
     },
     {
       "seq": "6369",
@@ -597,39 +619,6 @@
       "listPage": 6
     },
     {
-      "seq": "6304",
-      "title": "도시계획시설(공공청사: 강화군보건소)사업 공사완료 공고",
-      "noticeNumber": "공고 제2026-1781호",
-      "agency": "인천광역시 강화군 안전건설국 도시개발과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-23",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6304&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6303",
-      "title": "도시계획시설(공공청사: 강화군 보건소)사업 공사완료 공고",
-      "noticeNumber": "인천광역시 강화군 공고 제2026-1781호",
-      "agency": "인천광역시 강화군 도시건설국 도시개발과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-23",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6303&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6298",
-      "title": "도시관리계획(도로) 결정(안) 열람공고",
-      "noticeNumber": "울산광역시 울주군 공고 제2026-3193호",
-      "agency": "울산광역시 울주군",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-23",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6298&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
-    },
-    {
       "seq": "6296",
       "title": "의성 군계획시설(문화시설)사업 실시계획(변경)인가를 위한 열람공고",
       "noticeNumber": "경상북도 의성군 공고 제2026-2004호",
@@ -703,8 +692,8 @@
       "publishedAt": "2026-12-03",
       "hearingStartDate": "2026-12-03",
       "hearingEndDate": "2026-12-31",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6256&pageNo=9&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 9
+      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6256&pageNo=10&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
+      "listPage": 10
     }
   ]
 }
