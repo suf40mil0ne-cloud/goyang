@@ -1,6 +1,6 @@
 {
-  "crawledAt": "2026-12-24T13:28:16.122Z",
-  "count": 71,
+  "crawledAt": "2026-12-25T05:42:01.611Z",
+  "count": 62,
   "items": [
     {
       "seq": "6410",
@@ -586,17 +586,6 @@
       "listPage": 6
     },
     {
-      "seq": "6398",
-      "title": "서초동 1448 공공지원민간임대주택(청년안심주택) 공급촉진지구 지정·지구계획(변경) 등을 위한 열람 공고",
-      "noticeNumber": "서울특별시 서초구 공고 제2026-2474호",
-      "agency": "서울특별시 서초구 공간혁신국 도시계획과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6398&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
       "seq": "6386",
       "title": "중앙철재종합상가 시장정비사업 추진계획 승인 추천 신청에따른 재공람·공고",
       "noticeNumber": "서울특별시 금천구 공고 제2026-2176호",
@@ -652,50 +641,6 @@
       "listPage": 7
     },
     {
-      "seq": "6331",
-      "title": "도시계획시설(도로)사업 실시계획(변경)인가를 위한 주민 등의 의견청취 공고",
-      "noticeNumber": "충청남도 보령시 공고 제2026-2326호",
-      "agency": "충청남도 보령시 경제도시국 도시과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6331&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
-    },
-    {
-      "seq": "6330",
-      "title": "도시계획시설(도로)사업 실시계획(변경)인가를 위한 주민 등의 의견청취 공고",
-      "noticeNumber": "충청남도 보령시 공고 제2026-2327호",
-      "agency": "충청남도 보령시 경제도시국 도시과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6330&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
-    },
-    {
-      "seq": "6327",
-      "title": "논산시 도시관리계획(도로) 결정(변경)(안) 재공람 공고",
-      "noticeNumber": "충청남도 논산시 공고 제2026-2518호",
-      "agency": "충청남도 논산시 건설미래국 도시주택과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6327&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
-    },
-    {
-      "seq": "6314",
-      "title": "도시계획시설(학교) 사업 실시계획인가를 위한 열람공고",
-      "noticeNumber": "서울특별시 마포구 공고 제2026-1998호",
-      "agency": "서울특별시 마포구 도시환경국 도시계획과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6314&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
-    },
-    {
       "seq": "6307",
       "title": "수원 도시계획시설(도로: 소로1-376호선) 사업시행자 지정 및 실시계획인가 공고",
       "noticeNumber": "경기도 수원시 공고 제2026-2756호",
@@ -705,28 +650,6 @@
       "hearingEndDate": "2026-12-25",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6307&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 7
-    },
-    {
-      "seq": "6296",
-      "title": "의성 군계획시설(문화시설)사업 실시계획(변경)인가를 위한 열람공고",
-      "noticeNumber": "경상북도 의성군 공고 제2026-2004호",
-      "agency": "경상북도 의성군 도시환경국 농촌활력과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6296&pageNo=8&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 8
-    },
-    {
-      "seq": "6295",
-      "title": "도시관리계획[노들역세권(본동 402-1번지 일대) 장기전세주택 건립을 위한 지구단위계획구역 지정 및 계획] 결정(변경)(안) 재열람공고",
-      "noticeNumber": "서울특별시 동작구 공고 제2026-2051호",
-      "agency": "서울특별시 동작구 신속개발국 재건축사업과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6295&pageNo=8&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 8
     },
     {
       "seq": "6297",
@@ -760,28 +683,6 @@
       "hearingEndDate": "2027-01-04",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6310&pageNo=9&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 9
-    },
-    {
-      "seq": "6262",
-      "title": "도시계획시설(주차장)사업 공사완료 공고",
-      "noticeNumber": "공고 제2026-1609호",
-      "agency": "인천광역시 계양구 안전도시국 도시재생혁신과",
-      "publishedAt": "2026-12-03",
-      "hearingStartDate": "2026-12-03",
-      "hearingEndDate": "2026-12-24",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6262&pageNo=10&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 10
-    },
-    {
-      "seq": "6256",
-      "title": "망원동 416-53번지 일대 주택정비형 재개발사업 정비계획 수립 및 정비구역 지정(안)에 대한 공람공고(정정)",
-      "noticeNumber": "서울특별시 마포구 공고 제2026-1940호",
-      "agency": "서울특별시 마포구 도시환경국 도시계획과",
-      "publishedAt": "2026-12-03",
-      "hearingStartDate": "2026-12-03",
-      "hearingEndDate": "2026-12-31",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6256&pageNo=11&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 11
     }
   ]
 }
