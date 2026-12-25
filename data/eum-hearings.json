@@ -1,6 +1,6 @@
 {
-  "crawledAt": "2026-12-25T13:17:05.806Z",
-  "count": 62,
+  "crawledAt": "2026-12-25T19:37:57.614Z",
+  "count": 59,
   "items": [
     {
       "seq": "6410",
@@ -520,17 +520,6 @@
       "listPage": 6
     },
     {
-      "seq": "6312",
-      "title": "영양 군관리계획(장사시설, 도로) 결정(변경)(안) 재공람 공고",
-      "noticeNumber": "경상북도 영양군 공고 제2026-1002호",
-      "agency": "경상북도 영양군 지역개발과",
-      "publishedAt": "2026-12-11",
-      "hearingStartDate": "2026-12-11",
-      "hearingEndDate": "2026-12-25",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6312&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
       "seq": "6305",
       "title": "김제 도시계획시설(체육시설:18홀 대중형골프장) 공사완료 공고",
       "noticeNumber": "전북특별자치도 김제시 공고 제2026-1348호",
@@ -561,17 +550,6 @@
       "hearingStartDate": "2026-12-11",
       "hearingEndDate": "2026-12-31",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6299&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 6
-    },
-    {
-      "seq": "6277",
-      "title": "의정부 도시관리계획[도시계획시설:공원(금오근린공원)] 결정(변경)(안) 주민 열람 재공고(2차)",
-      "noticeNumber": "경기도 의정부시 공고 제2026-2398호",
-      "agency": "경기도 의정부시",
-      "publishedAt": "2026-12-11",
-      "hearingStartDate": "2026-12-11",
-      "hearingEndDate": "2026-12-25",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6277&pageNo=6&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 6
     },
     {
@@ -638,17 +616,6 @@
       "hearingStartDate": "2026-12-10",
       "hearingEndDate": "2026-12-28",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6337&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 7
-    },
-    {
-      "seq": "6307",
-      "title": "수원 도시계획시설(도로: 소로1-376호선) 사업시행자 지정 및 실시계획인가 공고",
-      "noticeNumber": "경기도 수원시 공고 제2026-2756호",
-      "agency": "경기도 수원시 도시정책실 지구단위계획과",
-      "publishedAt": "2026-12-10",
-      "hearingStartDate": "2026-12-10",
-      "hearingEndDate": "2026-12-25",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6307&pageNo=7&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 7
     },
     {
