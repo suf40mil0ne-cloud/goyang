@@ -1,6 +1,6 @@
 {
-  "crawledAt": "2027-01-01T07:56:21.279Z",
-  "count": 45,
+  "crawledAt": "2027-01-01T16:29:33.031Z",
+  "count": 43,
   "items": [
     {
       "seq": "6445",
@@ -418,28 +418,6 @@
       "hearingStartDate": "2026-12-18",
       "hearingEndDate": "2027-01-04",
       "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6435&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 5
-    },
-    {
-      "seq": "6370",
-      "title": "여주 도시관리계획[용도지구, 지구단위계획구역 및 계획(예우담관광농원지구→상대2지구), 도로] 결정(변경)(안) 재공람·공고",
-      "noticeNumber": "경기도 여주시 공고 제2026-2154호",
-      "agency": "경기도 여주시 도시건설국 도시계획과",
-      "publishedAt": "2026-12-18",
-      "hearingStartDate": "2026-12-18",
-      "hearingEndDate": "2027-01-01",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6370&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
-      "listPage": 5
-    },
-    {
-      "seq": "6364",
-      "title": "전주 도시관리계획(도시계획시설:연구시설) 결정(안)에 대한 주민 의견청취 공고",
-      "noticeNumber": "전북특별자치도 전주시 공고 제2026-2740호",
-      "agency": "전북특별자치도 전주시 건설안전국 도시계획과",
-      "publishedAt": "2026-12-18",
-      "hearingStartDate": "2026-12-18",
-      "hearingEndDate": "2027-01-01",
-      "detailUrl": "https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?seq=6364&pageNo=5&zonenm=&startdt=&enddt=&chrgorg=&selSggCd=&select2=&select_3=&gosino=&mobile_yn=",
       "listPage": 5
     },
     {
